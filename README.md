@@ -1,6 +1,6 @@
 <div align="center">
   
-# Hi 👋, I'm Bahman
+# Hi, I'm Bahman
 ### A Software Architect
 
 <br>
